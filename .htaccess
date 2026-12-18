@@ -1,0 +1,12 @@
+DirectoryIndex index.php index.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Prefer PHP entry points
+  RewriteRule ^index\.html$ index.php [R=301,L]
+  RewriteRule ^blogs/index\.html$ blogs/index.php [R=301,L]
+
+  # Old static blog HTML URLs -> PHP post template
+  RewriteRule ^blogs/([a-z0-9-]+)\.html$ blogs/post.php?slug=$1 [R=301,L,QSA]
+</IfModule>
