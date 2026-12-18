@@ -533,28 +533,28 @@ p {
 
 .blogs-glow-left {
   position: absolute;
-  width: 570px;
-  height: 570px;
-  left: -220px;
-  top: -160px;
-  border-radius: 570px;
-  opacity: 0.42;
+  width: 420px;
+  height: 420px;
+  left: -180px;
+  top: -120px;
+  border-radius: 50%;
+  opacity: 0.18;
   background: #B9783E;
-  filter: blur(112px);
+  filter: blur(140px);
   pointer-events: none;
   z-index: -1;
 }
 
 .blogs-glow-right {
   position: absolute;
-  width: 570px;
-  height: 570px;
-  right: -240px;
-  bottom: -200px;
-  border-radius: 570px;
-  opacity: 0.42;
+  width: 420px;
+  height: 420px;
+  right: -200px;
+  bottom: -160px;
+  border-radius: 50%;
+  opacity: 0.16;
   background: #B9783E;
-  filter: blur(112px);
+  filter: blur(140px);
   pointer-events: none;
   z-index: -1;
 }

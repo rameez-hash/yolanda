@@ -27,17 +27,22 @@ document.addEventListener('DOMContentLoaded', () => {
 
   if (contactForm && formStatus) {
     contactForm.addEventListener('submit', (event) => {
-      event.preventDefault();
-
       const name = document.getElementById('contactName')?.value.trim();
       const email = document.getElementById('contactEmail')?.value.trim();
       const message = document.getElementById('contactMessage')?.value.trim();
 
       if (!name || !email || !message) {
+        event.preventDefault();
         formStatus.textContent = 'Please fill in your name, email, and message.';
         return;
       }
 
+      // Let PHP handle submission when form action is set
+      if (contactForm.getAttribute('action')) {
+        return;
+      }
+
+      event.preventDefault();
       formStatus.textContent = 'Thank you for reaching out! Your message has been sent.';
       contactForm.reset();
     });
